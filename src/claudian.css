@@ -984,7 +984,7 @@ body:not(.is-mobile) .mod-left-split .workspace-tabs.mod-top-left-space .workspa
   align-self: stretch;
   gap: 0;
   max-height: none;
-  padding: 0 8px;
+  padding: 0;
 }
 
 body:not(.is-mobile) .mod-left-split .workspace-tabs.mod-top-left-space .workspace-tab-header {
@@ -1012,6 +1012,11 @@ body:not(.is-mobile) .mod-left-split .workspace-tabs.mod-top-left-space .workspa
 
 body:not(.is-mobile) .mod-left-split .workspace-leaf-content > :is(.node-insert-event, .view-content) {
   padding: 0 8px 8px;
+}
+
+/* The row's 36px padding already matches the tab inset, icon and gap. */
+body:not(.is-mobile) .mod-left-split .workspace-leaf-content[data-type="file-explorer"] :is(.view-content, .nav-files-container) {
+  padding-inline-start: 0;
 }
 
 body :is(.mod-left-split, .workspace-drawer.mod-left) :is(.tree-item-self, .tree-item-inner) {
